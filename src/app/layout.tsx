@@ -20,7 +20,7 @@ const plexMono = IBM_Plex_Mono({
   display: "swap",
 });
 
-const title = "대림 아이제이팩 | 친환경 비닐·연포장 전문 기업";
+const title = "대림 아이제이팩 | (주)아이제이팩 친환경 비닐·연포장 전문 기업";
 const description =
   "친환경 비닐·연포장 전문 기업 (주)아이제이팩. 그라비어 인쇄부터 합지·제대까지 일괄 생산, 녹색기술인증·ISO 9001·14001 보유.";
 
